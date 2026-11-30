@@ -42,6 +42,22 @@ Carpeta [`avances/`](avances/), entregables de avance solicitados por la univers
 | Primer avance | `primer-avance.docx` |
 | Segundo avance | `segundo-avance.docx` |
 
+## Reporte final
+
+Carpeta [`reporte-final/`](reporte-final/):
+
+| Archivo | Descripción |
+|---|---|
+| `reporte-final.docx` | Reporte final (editable) |
+| `reporte-final-compilado.pdf` | Reporte final compilado con el primer y segundo avance |
+| `instrucciones-reporte-final.pdf` | Formato solicitado por la universidad |
+
+**Pendiente:** el reporte final aún contiene puntos resaltados en amarillo por actualizar, y el reporte de la semana 16 todavía no existe.
+
+## Recopilación
+
+Carpeta [`recopilacion/`](recopilacion/): notas semanales (`semana-03.md` a `semana-15.md`) hechas con commits, PRs e issues, a partir de las cuales se redactaron los reportes.
+
 La semana 1 corresponde al 9–15 de agosto de 2026; las semanas 1 y 2 aún no están incluidas.
 
 ## Dataframe
